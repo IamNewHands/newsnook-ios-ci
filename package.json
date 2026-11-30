@@ -231,13 +231,13 @@
   },
   "dependencies": {
     "@capacitor-community/media": "^9.1.0",
-    "@capacitor/android": "8.4.2",
+    "@capacitor/android": "8.4.3",
     "@capacitor/app": "8.0.1",
     "@capacitor/browser": "8.0.1",
     "@capacitor/core": "8.4.2",
     "@capacitor/filesystem": "^8.1.2",
     "@capacitor/haptics": "^8.0.2",
-    "@capacitor/ios": "8.4.2",
+    "@capacitor/ios": "8.4.3",
     "@capacitor/network": "^8.0.1",
     "@capacitor/preferences": "8.0.1",
     "@capacitor/share": "^8.0.1",
@@ -245,7 +245,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "animejs": "^4.5.0",
     "dashjs": "^5.2.1",
-    "dompurify": "^3.4.12",
+    "dompurify": "^3.4.17",
     "driver.js": "^1.8.0",
     "fast-xml-parser": "^5.10.1",
     "hls.js": "^1.6.16",
@@ -259,7 +259,7 @@
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "8.4.2",
     "@types/mozilla-readability": "^0.2.1",
     "@types/node": "^24.13.3",
@@ -273,7 +273,7 @@
     "socks-proxy-agent": "^10.1.0",
     "tsx": "^4.23.12",
     "typescript": "~6.0.2",
-    "undici": "^8.10.0",
-    "vite": "^8.2.0"
+    "undici": "^8.12.2",
+    "vite": "^8.4.0"
   }
 }
